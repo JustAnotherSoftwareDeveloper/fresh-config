@@ -1,0 +1,396 @@
+{
+  "version": 4,
+  "theme": "builtin://solarized-dark",
+  "active_keybinding_map": "vscode",
+  "auto_attach": false,
+  "plugins": {
+    "dashboard": {
+      "enabled": true,
+      "settings": {
+        "weather_units": "Imperial",
+        "auto_open": true
+      }
+    },
+    "git_explorer": {
+      "enabled": true,
+      "settings": {
+        "color_names": true
+      }
+    },
+    "orchestrator": {
+      "enabled": true,
+      "settings": {
+        "auto_open_dock": "never"
+      }
+    },
+    "welcome_screen": {
+      "enabled": true,
+      "settings": {
+        "show_on_startup": false
+      }
+    }
+  },
+  "editor": {
+    "animations": false,
+    "cursor_jump_animation": false,
+    "smooth_scroll": false,
+    "viewport_edge_fade": false,
+    "hide_current_line_on_selection": true,
+    "line_wrap": false,
+    "show_menu_bar": false,
+    "show_horizontal_scrollbar": true,
+    "show_tilde": false,
+    "scroll_offset": 6,
+    "indentation_guide": "active",
+    "nerd_font_icons": true,
+    "rulers": [88, 120],
+    "whitespace_spaces_trailing": true,
+    "trim_trailing_whitespace_on_save": true,
+    "ensure_final_newline_on_save": true,
+    "completion_popup_auto_show": true,
+    "quick_suggestions_delay_ms": 100,
+    "enable_semantic_tokens_full": true,
+    "diagnostics_inline_text": true,
+    "mouse_hover_delay_ms": 250,
+    "auto_save_enabled": false
+  },
+  "terminal": {
+    "close_on_exit": true
+  },
+  "file_browser": {
+    "show_hidden": true
+  },
+  "file_explorer": {
+    "follow_active_buffer": true,
+    "show_hidden": true
+  },
+  "languages": {
+    "markdown": {
+      "tab_size": 2,
+      "line_wrap": true
+    },
+    "python": {
+      "format_on_save": true
+    },
+    "rust": {
+      "formatter": {
+        "command": "rustfmt",
+        "args": ["--edition", "2024"],
+        "stdin": true,
+        "timeout_ms": 10000
+      },
+      "format_on_save": true
+    },
+    "go": {
+      "use_tabs": true,
+      "tab_size": 4,
+      "formatter": {
+        "command": "goimports",
+        "args": [],
+        "stdin": true,
+        "timeout_ms": 10000
+      },
+      "format_on_save": true
+    },
+    "c": {
+      "format_on_save": true
+    },
+    "cpp": {
+      "format_on_save": true
+    },
+    "typescript": {
+      "tab_size": 2,
+      "format_on_save": true
+    },
+    "javascript": {
+      "tab_size": 2,
+      "format_on_save": true
+    },
+    "html": {
+      "tab_size": 2,
+      "formatter": {
+        "command": "prettier",
+        "args": ["--stdin-filepath", "$FILE"],
+        "stdin": true,
+        "timeout_ms": 10000
+      },
+      "format_on_save": true
+    },
+    "css": {
+      "tab_size": 2,
+      "formatter": {
+        "command": "prettier",
+        "args": ["--stdin-filepath", "$FILE"],
+        "stdin": true,
+        "timeout_ms": 10000
+      },
+      "format_on_save": true
+    },
+    "json": {
+      "tab_size": 2,
+      "format_on_save": true
+    },
+    "jsonc": {
+      "tab_size": 2,
+      "format_on_save": true
+    },
+    "yaml": {
+      "tab_size": 2,
+      "format_on_save": true
+    },
+    "toml": {
+      "formatter": {
+        "command": "taplo",
+        "args": ["format", "-"],
+        "stdin": true,
+        "timeout_ms": 10000
+      },
+      "format_on_save": true
+    },
+    "bash": {
+      "tab_size": 2,
+      "formatter": {
+        "command": "shfmt",
+        "args": ["-i", "2"],
+        "stdin": true,
+        "timeout_ms": 10000
+      },
+      "format_on_save": true
+    },
+    "lua": {
+      "tab_size": 2,
+      "formatter": {
+        "command": "stylua",
+        "args": ["-"],
+        "stdin": true,
+        "timeout_ms": 10000
+      },
+      "format_on_save": true
+    }
+  },
+  "lsp": {
+    "rust": [
+      {
+        "command": "rust-analyzer",
+        "enabled": true,
+        "auto_start": true,
+        "root_markers": ["Cargo.toml", "rust-project.json", ".git"],
+        "initialization_options": {
+          "check": {
+            "command": "clippy"
+          }
+        },
+        "process_limits": {
+          "enabled": false
+        }
+      }
+    ],
+    "python": [
+      {
+        "command": "basedpyright-langserver",
+        "args": ["--stdio"],
+        "enabled": true,
+        "auto_start": true,
+        "root_markers": [
+          "pyproject.toml",
+          "setup.py",
+          "setup.cfg",
+          "pyrightconfig.json",
+          ".git"
+        ]
+      },
+      {
+        "command": "ruff",
+        "args": ["server"],
+        "enabled": true,
+        "auto_start": true,
+        "root_markers": [
+          "pyproject.toml",
+          "ruff.toml",
+          ".ruff.toml",
+          ".git"
+        ]
+      }
+    ],
+    "typescript": [
+      {
+        "command": "typescript-language-server",
+        "args": ["--stdio"],
+        "enabled": true,
+        "auto_start": true,
+        "root_markers": ["tsconfig.json", "jsconfig.json", "package.json", ".git"],
+        "language_id_overrides": {
+          "tsx": "typescriptreact"
+        },
+        "initialization_options": {
+          "preferences": {
+            "includeInlayParameterNameHints": "literals",
+            "includeInlayFunctionLikeReturnTypeHints": true,
+            "includeInlayPropertyDeclarationTypeHints": true
+          }
+        }
+      }
+    ],
+    "javascript": [
+      {
+        "command": "typescript-language-server",
+        "args": ["--stdio"],
+        "enabled": true,
+        "auto_start": true,
+        "root_markers": ["tsconfig.json", "jsconfig.json", "package.json", ".git"],
+        "language_id_overrides": {
+          "jsx": "javascriptreact"
+        },
+        "initialization_options": {
+          "preferences": {
+            "includeInlayParameterNameHints": "literals",
+            "includeInlayFunctionLikeReturnTypeHints": true,
+            "includeInlayPropertyDeclarationTypeHints": true
+          }
+        }
+      }
+    ],
+    "go": [
+      {
+        "command": "gopls",
+        "args": [],
+        "enabled": true,
+        "auto_start": true,
+        "root_markers": ["go.mod", "go.work", ".git"],
+        "initialization_options": {
+          "staticcheck": true,
+          "hints": {
+            "assignVariableTypes": true,
+            "compositeLiteralFields": true,
+            "constantValues": true,
+            "functionTypeParameters": true,
+            "parameterNames": true,
+            "rangeVariableTypes": true
+          }
+        }
+      }
+    ],
+    "c": [
+      {
+        "command": "clangd",
+        "args": [],
+        "enabled": true,
+        "auto_start": true,
+        "root_markers": ["compile_commands.json", "CMakeLists.txt", "Makefile", ".git"]
+      }
+    ],
+    "cpp": [
+      {
+        "command": "clangd",
+        "args": [],
+        "enabled": true,
+        "auto_start": true,
+        "root_markers": ["compile_commands.json", "CMakeLists.txt", "Makefile", ".git"]
+      }
+    ],
+    "html": [
+      {
+        "command": "vscode-html-language-server",
+        "args": ["--stdio"],
+        "enabled": true,
+        "auto_start": true
+      }
+    ],
+    "css": [
+      {
+        "command": "vscode-css-language-server",
+        "args": ["--stdio"],
+        "enabled": true,
+        "auto_start": true
+      }
+    ],
+    "json": [
+      {
+        "command": "vscode-json-language-server",
+        "args": ["--stdio"],
+        "enabled": true,
+        "auto_start": true
+      }
+    ],
+    "jsonc": [
+      {
+        "command": "vscode-json-language-server",
+        "args": ["--stdio"],
+        "enabled": true,
+        "auto_start": true
+      }
+    ],
+    "bash": [
+      {
+        "command": "bash-language-server",
+        "args": ["start"],
+        "enabled": true,
+        "auto_start": true
+      }
+    ],
+    "yaml": [
+      {
+        "command": "yaml-language-server",
+        "args": ["--stdio"],
+        "enabled": true,
+        "auto_start": true
+      }
+    ],
+    "toml": [
+      {
+        "command": "taplo",
+        "args": ["lsp", "stdio"],
+        "enabled": true,
+        "auto_start": true
+      }
+    ],
+    "markdown": [
+      {
+        "command": "marksman",
+        "args": ["server"],
+        "enabled": true,
+        "auto_start": true
+      }
+    ],
+    "lua": [
+      {
+        "command": "lua-language-server",
+        "args": [],
+        "enabled": true,
+        "auto_start": true,
+        "root_markers": [
+          ".luarc.json",
+          ".luarc.jsonc",
+          ".luacheckrc",
+          ".stylua.toml",
+          ".git"
+        ]
+      }
+    ],
+    "java": [
+      {
+        "command": "jdtls",
+        "args": [],
+        "enabled": true,
+        "auto_start": true,
+        "root_markers": [
+          "pom.xml",
+          "build.gradle",
+          "build.gradle.kts",
+          ".git"
+        ],
+        "process_limits": {
+          "enabled": false
+        }
+      }
+    ],
+    "dockerfile": [
+      {
+        "command": "docker-langserver",
+        "args": ["--stdio"],
+        "enabled": true,
+        "auto_start": true
+      }
+    ]
+  }
+}

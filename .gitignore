@@ -1,0 +1,15 @@
+# Editor backups and OS metadata
+*.bak.*
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Fresh generated runtime files
+types/
+tsconfig.json
+plugins/
+grammars/
+themes/
+languages/
+bundles/
